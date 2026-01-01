@@ -1,0 +1,50 @@
+Jan 15 08:23:45 webserver01 nginx[1234]: [INFO] Server started successfully on port 80
+Jan 15 08:23:46 webserver01 systemd[1]: [INFO] Started nginx - high performance web server
+192.168.1.100 - - [15/Jan/2025:08:24:12 -0500] "GET /index.html HTTP/1.1" 200 1024
+192.168.1.101 - - [15/Jan/2025:08:24:15 -0500] "GET /api/users HTTP/1.1" 200 2048
+Jan 15 08:25:01 webserver01 cron[2156]: [INFO] Cron job started: daily_backup.sh
+Jan 15 08:25:03 webserver01 backup[2157]: [INFO] Backup process initiated for /var/www
+192.168.1.102 - - [15/Jan/2025:08:25:30 -0500] "POST /api/login HTTP/1.1" 200 512
+Jan 15 08:26:12 webserver01 sshd[2234]: [INFO] Accepted publickey for admin from 192.168.1.50 port 52234
+Jan 15 08:27:45 webserver01 app[3421]: [WARN] Database connection pool nearing capacity: 45/50 connections in use
+192.168.1.103 - - [15/Jan/2025:08:28:01 -0500] "GET /assets/style.css HTTP/1.1" 200 8192
+Jan 15 08:28:30 webserver01 kernel: [INFO] eth0: link up, 1000Mbps, full duplex
+192.168.1.104 - - [15/Jan/2025:08:29:15 -0500] "GET /api/products HTTP/1.1" 200 4096
+Jan 15 08:30:00 webserver01 app[3421]: [ERROR] Failed to connect to Redis cache at localhost:6379 - Connection refused
+Jan 15 08:30:01 webserver01 app[3421]: [WARN] Falling back to in-memory cache due to Redis unavailability
+192.168.1.105 - - [15/Jan/2025:08:30:45 -0500] "GET /dashboard HTTP/1.1" 500 256
+Jan 15 08:31:22 webserver01 mysql[1567]: [WARN] InnoDB: Buffer pool usage has exceeded 80% - consider increasing buffer pool size
+192.168.1.106 - - [15/Jan/2025:08:32:10 -0500] "POST /api/orders HTTP/1.1" 201 1536
+Jan 15 08:33:05 webserver01 nginx[1234]: [ERROR] Upstream server timeout: backend01.local:8080 - Connection timed out
+192.168.1.107 - - [15/Jan/2025:08:33:30 -0500] "GET /products/laptop HTTP/1.1" 200 3072
+Jan 15 08:34:12 webserver01 app[3421]: [INFO] User authentication successful: user_id=12345
+Jan 15 08:35:00 webserver01 systemd[1]: [INFO] Started daily backup service
+192.168.1.108 - - [15/Jan/2025:08:35:45 -0500] "DELETE /api/cart/item/99 HTTP/1.1" 204 0
+Jan 15 08:36:23 webserver01 sshd[2567]: [WARN] Failed password for invalid user root from 203.0.113.45 port 48923
+Jan 15 08:36:24 webserver01 sshd[2567]: [WARN] Failed password for invalid user root from 203.0.113.45 port 48923
+Jan 15 08:36:25 webserver01 sshd[2567]: [ERROR] CRITICAL: Multiple failed login attempts detected from 203.0.113.45
+192.168.1.109 - - [15/Jan/2025:08:37:00 -0500] "GET /images/logo.png HTTP/1.1" 200 16384
+Jan 15 08:37:30 webserver01 fail2ban[892]: [INFO] Ban 203.0.113.45 for 600 seconds (3 failed attempts)
+192.168.1.110 - - [15/Jan/2025:08:38:15 -0500] "POST /api/comments HTTP/1.1" 201 768
+Jan 15 08:39:01 webserver01 app[3421]: [DEBUG] Cache hit ratio: 87.3% over last 1000 requests
+Jan 15 08:40:00 webserver01 logrotate[3891]: [INFO] Rotating log files
+192.168.1.111 - - [15/Jan/2025:08:40:30 -0500] "GET /search?q=laptop HTTP/1.1" 200 5120
+Jan 15 08:41:15 webserver01 mysql[1567]: [ERROR] Deadlock detected in transaction - rolling back
+Jan 15 08:41:16 webserver01 app[3421]: [ERROR] Database transaction failed: Deadlock found when trying to get lock
+192.168.1.112 - - [15/Jan/2025:08:42:00 -0500] "PUT /api/profile/settings HTTP/1.1" 200 512
+Jan 15 08:43:00 webserver01 nginx[1234]: [INFO] Reload signal received, reloading configuration
+Jan 15 08:43:01 webserver01 nginx[1234]: [INFO] Configuration reload completed successfully
+192.168.1.113 - - [15/Jan/2025:08:43:45 -0500] "GET /about HTTP/1.1" 200 2048
+Jan 15 08:44:30 webserver01 app[3421]: [WARN] API rate limit exceeded for client 192.168.1.114 - throttling requests
+192.168.1.114 - - [15/Jan/2025:08:45:00 -0500] "GET /api/data HTTP/1.1" 429 128
+Jan 15 08:46:00 webserver01 kernel: [WARN] Out of memory: Kill process 3892 (chrome) score 250 or sacrifice child
+Jan 15 08:46:15 webserver01 systemd-oomd[678]: [CRITICAL] System memory pressure critical - OOM killer activated
+192.168.1.115 - - [15/Jan/2025:08:47:00 -0500] "GET /contact HTTP/1.1" 200 1024
+Jan 15 08:48:00 webserver01 backup[2157]: [INFO] Backup completed successfully - 2.3 GB archived to /mnt/backups
+Jan 15 08:49:12 webserver01 sshd[4123]: [INFO] Accepted publickey for developer from 192.168.1.75 port 59823
+192.168.1.116 - - [15/Jan/2025:08:50:00 -0500] "GET /pricing HTTP/1.1" 200 3584
+Jan 15 08:51:00 webserver01 app[3421]: [INFO] Scheduled maintenance task completed in 125ms
+Jan 15 08:52:30 webserver01 nginx[1234]: [ERROR] SSL certificate expires in 7 days - renewal required
+192.168.1.117 - - [15/Jan/2025:08:53:00 -0500] "POST /api/feedback HTTP/1.1" 201 256
+Jan 15 08:54:00 webserver01 cron[5234]: [INFO] Daily cleanup job completed
+Jan 15 08:55:15 webserver01 app[3421]: [WARN] Disk space on /var partition at 82% - cleanup recommended

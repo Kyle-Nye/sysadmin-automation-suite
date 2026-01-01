@@ -1,0 +1,23 @@
+# Python Dependencies for SysAdmin Automation Suite
+# ===================================================
+#
+# All scripts are written using Python 3.6+ standard library only.
+# No external packages are required for basic functionality.
+#
+# Python Version: 3.6 or higher
+#
+# Optional dependencies for enhanced functionality:
+# (These are not required but can provide additional features)
+
+# For colored terminal output (optional enhancement)
+colorama>=0.4.6
+
+# For progress bars in backup operations (optional)
+tqdm>=4.66.0
+
+# For advanced log parsing and analysis (optional)
+python-dateutil>=2.8.2
+
+# For testing (development only)
+pytest>=7.4.0
+pytest-cov>=4.1.0
